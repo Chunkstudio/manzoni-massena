@@ -393,6 +393,75 @@ section{background:none;color:var(--paper)}
 .mobile .metrics .pair strong{--size:76px}
 .mobile .metrics .pair .unit{font-size:44px;margin:0 0 8px}
 
+#board{z-index:5;background:#080608;position:absolute;inset:0;overflow:hidden}
+.tile{position:absolute;border-radius:33px;overflow:hidden;isolation:isolate;color:#fff8f4;display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(150deg,#262326,#181619 66%);box-shadow:inset 0 1px 1px #ffffff18;transform-origin:50% 50%;will-change:transform,opacity}
+.tile::after{content:'';position:absolute;inset:0;border:1.5px solid #ffffff0c;border-radius:inherit;pointer-events:none}
+.content{position:relative;width:100%;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:.034em;line-height:1;letter-spacing:-.065em;font-weight:700;white-space:nowrap}
+.num{font-size:1em;padding-right:.05em}
+small{font-size:.51em;letter-spacing:-.055em}
+.label{font-size:var(--label);font-weight:400;line-height:1.08;letter-spacing:-.038em;color:#e5dedf}
+.red{background:radial-gradient(ellipse at 12% -25%,#ff6944,#f21f0c 48%,#bd001b 110%)}
+.red .label{color:#fff}
+.rose .num,.rose .pair b{background:linear-gradient(115deg,#ffb488,#ff493e 57%,#ff2957);background-clip:text;-webkit-background-clip:text;color:transparent}
+.light{background:linear-gradient(120deg,#fffdfa,#ffebdc);color:#260908}.light .label{color:#4b2224}
+.deep{background:radial-gradient(ellipse at 50% 120%,#aa0b1c,#380910 66%,#230c0f)}
+#year{background:radial-gradient(ellipse at 50% 75%,#9f001d,#400014 57%,#17080f);z-index:6}
+#year .content{gap:0;justify-content:center;transform:translateY(-5%)}
+#year .label{font-weight:700;letter-spacing:-.052em;color:#fff6ef}
+#year .num{letter-spacing:-.085em}
+.art{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1}
+.pair{display:flex;width:94%;justify-content:space-evenly;align-items:baseline}
+.pair>div{display:flex;flex-direction:column;align-items:center;gap:.07em}
+.pair b{letter-spacing:-.063em}
+.pair span,.cap{font-size:var(--label);letter-spacing:-.036em;font-weight:400}
+.cap{margin-bottom:.38em;font-weight:700}
+.sub{margin-top:.18em;font-size:calc(var(--label)*.82);letter-spacing:-.02em;color:#e2c6c6;font-weight:400}
+#crew .pair{justify-content:space-around}
+#crew .pair span{white-space:normal;line-height:1.03}
+#crew .pair>div{flex:1}
+#reach .num,#insta .num,#led .num{color:#fff6f1}
+#hours .content,#views .content,#party .content,#live .content{transform:translateY(-3%)}
+#party{background:linear-gradient(164deg,#630123,#df0928 52%,#fb3c1f)}
+#messages{background:linear-gradient(135deg,#fff,#ffede3)}
+#live{background:linear-gradient(130deg,#34070e,#6b0914)}
+#live .pair span,#crew .pair span{font-size:calc(var(--label)*.89)}
+#live .cap{color:#ffd7c7}
+#views{background:radial-gradient(ellipse at 65% 125%,#dc0b23,#5c061c 59%,#250711)}
+#views .num,#streams .num{letter-spacing:-.078em}
+#views small,#streams small{font-size:.55em}
+#views .label,#streams .label{font-weight:700}
+#ten .sub{color:#792f31}
+#ground{background:linear-gradient(170deg,#201b20,#38070c)}
+.hidden{display:none}
+#year .art{transform-origin:50% 0}
+#year .label,.deep .label{ text-shadow:0 2px 10px #31000c,0 1px 5px #31000c}
+#year .num{letter-spacing:-.069em}
+#hours .art{opacity:.68}
+#lamps .art{background:radial-gradient(ellipse at 50% 112%,#f7552c 0%,#ab1020 21%,#35020a 66%)}
+#ground .art{opacity:.65}
+#party .art{opacity:.7}
+#live .pair{justify-content:space-around}
+#live .cap{font-size:calc(var(--label)*1.17)}
+.road,.dates{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.road h3,.dates h3{font-size:101px;letter-spacing:-.065em;line-height:1}
+.road p{font-size:48px;color:#ffcec1;margin-top:24px}
+.road h4{font-size:92px;letter-spacing:-.06em;--wait:.35s}
+.road .headline{font-weight:700;font-size:310px;line-height:1.04;letter-spacing:-.078em;margin:28px 0;--wait:.19s;background:linear-gradient(120deg,#ffdfc5,#ff593c 50%,#ff193d);background-clip:text;-webkit-background-clip:text;color:transparent}
+.headline span{font-size:.59em;letter-spacing:-.068em}
+.partyHero .headline{font-size:375px}
+.stats{display:flex;justify-content:space-evenly;width:90%;font-size:112px;font-weight:700;letter-spacing:-.065em;--wait:.43s}
+.stats i{display:block;font:400 44px/1.2 Massena;letter-spacing:-.04em}
+.rig .stats{display:grid;grid-template-columns:repeat(3,1fr);row-gap:60px;font-size:91px}
+.rig .headline{font-size:235px;margin:0 0 75px}
+.months{display:grid;width:90%;grid-template-columns:repeat(3,1fr);text-align:left;gap:46px 50px;margin-top:65px}
+.months article{border-top:3px solid #ff4637;padding-top:18px}
+.months h4{font-size:60px;margin-bottom:15px;letter-spacing:-.056em}
+.months p{font-size:34px;line-height:1.53;letter-spacing:-.036em}
+.months b{color:#ff9986;letter-spacing:-.03em;float:right}
+.dates h3 span{color:#ff4534}
+.tile .content{flex-shrink:0;transform-origin:center}
+#board[hidden]{display:none}
+
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style></head>
 <body><main>
@@ -429,35 +498,17 @@ section{background:none;color:var(--paper)}
 <div><strong>3%</strong><p>engagement<br>medio</p></div>
 </div>
 </section>
-<section class="events"><h2 class="reveal">Eventi <em>2027</em></h2>
-<div class="abs grid">
-<div class="mo rv" style="grid-column:1;--c:0"><b>Gen</b></div><div class="mo rv" style="grid-column:2;--c:1"><b>Feb</b></div><div class="mo rv" style="grid-column:3;--c:2"><b>Mar</b></div><div class="mo rv" style="grid-column:4;--c:3"><b>Apr</b></div><div class="mo rv" style="grid-column:5;--c:4"><b>Mag</b></div><div class="mo rv" style="grid-column:6;--c:5"><b>Giu</b></div><div class="mo rv" style="grid-column:7;--c:6"><b>Lug</b></div><div class="mo rv" style="grid-column:8;--c:7"><b>Ago</b></div><div class="mo rv" style="grid-column:9;--c:8"><b>Set</b></div><div class="mo rv" style="grid-column:10;--c:9"><b>Ott</b></div><div class="mo rv" style="grid-column:11;--c:10"><b>Nov</b></div><div class="mo rv" style="grid-column:12;--c:11"><b>Dic</b></div>
-<div class="evt solid rv pp" style="grid-column:3;grid-row:1;--c:2"><p class="e">Deejay Ten</p><p class="c">Torino</p></div>
-<div class="evt solid rv pp" style="grid-column:4;grid-row:1;--c:3"><p class="e">Deejay Ten</p><p class="c">Bari</p></div>
-<div class="evt solid rv pp" style="grid-column:5;grid-row:1;--c:4"><p class="e">Deejay Ten</p><p class="c">Treviso</p></div>
-<div class="evt dark rv pp" style="grid-column:6;grid-row:1;--c:5"><p class="e">Party Like a Deejay</p><p class="c">Milano</p></div>
-<div class="evt solid rv pp" style="grid-column:10;grid-row:1;--c:9"><p class="e">Deejay Ten</p><p class="c">Milano</p><p class="c">Firenze</p></div>
-<div class="evt dark rv" style="grid-column:1;grid-row:3;--c:0"><p class="e">Fuori</p><p class="c">Massena</p></div>
-<div class="evt dark bar rv" style="grid-column:2 / span 4;grid-row:3;--c:1"><p class="c">Morning Club in tour</p><p class="e">4 tappe</p></div>
-<div class="evt line bar rv" style="grid-column:1 / span 3;grid-row:4;--c:0"><p class="c">Vertical Winter Tour</p><p class="e">9 tappe</p></div>
-<div class="evt solid bar rv" style="grid-column:7 / span 2;grid-row:4;--c:6"><p class="c">Vertical Summer Tour</p><p class="e">9 tappe</p></div>
-<div class="evt line rv" style="grid-column:12;grid-row:4;--c:11"><p class="e">Vertical</p><p class="c">Winter Tour</p></div>
-    </div>
-    <div class="tlist"><h2 class="ttm">Eventi <span>2027</span></h2>
-      <div class="li rv"><p class="mm">Gen</p><div class="evs"><div class="evt dark"><p class="c">Fuori Massena</p></div></div></div>
-      <div class="li rv"><p class="mm">Gen–Mar<br>+ Dic</p><div class="evs"><div class="evt line"><p class="c">Vertical Winter Tour</p><p class="e">9 tappe</p></div></div></div>
-      <div class="li rv"><p class="mm">Feb–Mag</p><div class="evs"><div class="evt dark"><p class="c">Morning Club in tour</p><p class="e">4 tappe</p></div></div></div>
-      <div class="li rv"><p class="mm">Mar</p><div class="evs"><div class="evt solid"><p class="e">Deejay Ten</p><p class="c">Torino</p></div></div></div>
-      <div class="li rv"><p class="mm">Apr</p><div class="evs"><div class="evt solid"><p class="e">Deejay Ten</p><p class="c">Bari</p></div></div></div>
-      <div class="li rv"><p class="mm">Mag</p><div class="evs"><div class="evt solid"><p class="e">Deejay Ten</p><p class="c">Treviso</p></div></div></div>
-      <div class="li rv"><p class="mm">Giu</p><div class="evs"><div class="evt dark"><p class="e">Party Like a Deejay</p><p class="c">Milano</p></div></div></div>
-      <div class="li rv"><p class="mm">Lug–Ago</p><div class="evs"><div class="evt solid"><p class="c">Vertical Summer Tour</p><p class="e">9 tappe</p></div></div></div>
-      <div class="li rv"><p class="mm">Ott</p><div class="evs"><div class="evt solid"><p class="e">Deejay Ten</p><p class="c">Milano · Firenze</p></div></div></div>
-
-    </div>
-
-</section>
-<section data-extra aria-label="4 brand. 1 solo posto."></section>
+<section class="road">
+<div class="reveal"><h3>Fuori Massena</h3><p>Fabbrica del Vapore · 2025/26 e 2026/27</p></div>
+<div class="reveal headline">65 <span>spettacoli</span></div>
+<div class="stats reveal"><div>9<i>mesi di attività</i></div><div>50.000+<i>persone accolte</i></div><div>150<i>artisti ospitati</i></div></div></section>
+<section class="road"><h3 class="reveal">Deejay Ten</h3><div class="reveal headline">65.000+</div><h4 class="reveal">partecipanti in 4 città</h4><p class="reveal">Torino　 Bari　 Treviso　 Milano</p></section>
+<section class="road partyHero"><h3 class="reveal">Party Like a Deejay</h3><div class="reveal headline">270.000</div><h4 class="reveal">presenze</h4></section>
+<section class="road"><h3 class="reveal">Dietro le quinte</h3><div class="reveal headline">1.600 <span>persone</span></div><h4 class="reveal">circa 34.000 ore di lavoro</h4></section>
+<section class="road rig"><div class="reveal headline">15 <span>km di cavi</span></div>
+<div class="stats reveal"><div>300.000 m²<i>di suolo occupato</i></div><div>2.000 m²<i>di palchi</i></div><div>1.000<i>luci montate</i></div><div>1.000 m²<i>di LED</i></div><div>8.000 m²<i>di grafiche</i></div><div>200.000+<i>gadget distribuiti</i></div></div></section>
+<section class="dates"><h3 class="reveal">Eventi <span>2027</span></h3><div class="months"><article class="reveal" style="--wait:0.14s"><h4>Gennaio</h4><p>Radio Linetti Live Tour <b>3 show</b></p></article><article class="reveal" style="--wait:0.26s"><h4>Febbraio</h4><p>Radio Linetti Live Tour <b>3 show</b></p></article><article class="reveal" style="--wait:0.38s"><h4>Marzo</h4><p>Radio Linetti Live Tour <b>4 show</b></p><p>Deejay Ten <b>1ª tappa</b></p></article><article class="reveal" style="--wait:0.5s"><h4>Aprile</h4><p>m2o Morning Club Tour <b>3 tappe</b></p><p>m2o Fabbrica Design Week <b>6 giorni</b></p><p>Deejay Ten <b>2ª tappa</b></p></article><article class="reveal" style="--wait:0.62s"><h4>Maggio</h4><p>m2o Morning Club Tour <b>2 tappe</b></p><p>Salone del Libro di Torino <b>5 giorni</b></p><p>Deejay Ten <b>3ª tappa</b></p><p>Festival della TV di Dogliani <b>2 giorni</b></p></article><article class="reveal" style="--wait:0.74s"><h4>Giugno</h4><p>Party Like a Deejay <b>3 giorni</b></p></article></div></section><section aria-label="Radio e digital"></section><section aria-label="Eventi e produzione"></section><section aria-label="Tutti i numeri"></section>
+<div id="board" hidden></div><section data-extra aria-label="4 brand. 1 solo posto."></section>
 <section aria-label="Via Massena 2"></section></main>
 <script>
 const stage=document.querySelector('main'), slides=[...stage.querySelectorAll('section')];
@@ -476,7 +527,7 @@ function intro(){
  });
 }
 function resize(){
- mobile=innerHeight>innerWidth;
+ mobile=innerHeight>innerWidth && !(current>=6&&current<=14);
  stage.classList.toggle('mobile',mobile);intro();
  const scale=Math.min(innerWidth/stage.offsetWidth,innerHeight/stage.offsetHeight);
  stage.style.transform='scale('+scale+') translate(-50%,-50%)';
@@ -577,7 +628,7 @@ function numeral(x,y,size,roll,visible){
 }
 function finale(now){
  const c=ctx,w=canvas.width,h=canvas.height,m=mobile;
- const dest=current===8?2:step?1:0;
+ const dest=current===16?2:step?1:0;
  if(dest!==shot){from=shot===-1?Math.max(0,dest-1):position;origin=now;shot=dest}
  const z=reduced.matches?8:(now-origin)*.001;
  const time=reduced.matches?2:now*.00078;
@@ -678,7 +729,8 @@ function draw(){
  live=null;paint(performance.now());
 }
 function paint(now){
- if(current>=7){
+ if(current>=12&&current<=14){shot=-1;ctx.clearRect(0,0,canvas.width,canvas.height);return}
+ if(current>=15){
    finale(now);
    if(!reduced.matches)frame=requestAnimationFrame(paint);
    return;
@@ -686,7 +738,7 @@ function paint(now){
  shot=-1;
  const t=now*.00055;
  const w=canvas.width,h=canvas.height;
- const destination=current===8?11:current===7&&step?10:step&&(current===5||current===0)?(current===5?8:9):(current||0);
+ const destination=current>=6?([6,3,0,6,6,6][current-6]):step&&(current===5||current===0)?(current===5?8:9):(current||0);
  if(destination!==target||!live){
   target=destination;
   const goal=target===11?settings[8]:target===10?[.65,0,0,0,0]:target===8?[.955,.025,.33,.79,.64]:target===9?[.856,.19,.85,1,0]:settings[target];
@@ -721,11 +773,182 @@ function paint(now){
   }
  }
  art(now);
- if(!reduced.matches&&current!==8)frame=requestAnimationFrame(paint);
+ if(!reduced.matches)frame=requestAnimationFrame(paint);
 }
+const board=document.querySelector('#board');
+const tdata={
+ year:['','365','giorni','wave'],
+ hours:['red','21.236','ore di diretta','dial'],
+ music:['rose','16.740','ore di musica','bars'],
+ pod:['','4.000','episodi OnePodcast'],
+ messages:['light','3.052.000','messaggi degli ascoltatori'],
+ streams:['deep','250 <small>milioni</small>','di streaming','wave'],
+ views:['','3.2 <small>miliardi</small>','di views','fan'],
+ reach:['','114.8 <small>milioni</small>','di reach'],
+ eng:['rose','3%','engagement medio'],
+ insta:['','18<small>mila</small>','pubblicazioni Instagram',null,'Stories incluse · 63% video nel feed'],
+ tik:['rose','5<small>mila</small>','pubblicazioni TikTok',null,'Quasi tutte video'],
+ crew:['rose',[['138','speaker e<br>podcaster'],['32','fonici'],['31','in redazione']],''],
+ live:['',[['65','spettacoli'],['9','mesi'],['50.000+','persone'],['150','artisti']],'Fuori Massena · 25/26 e 26/27','rays'],
+ ten:['light','65.000+','partecipanti alla Deejay Ten',null,'4 tappe'],
+ party:['red','270.000','presenze a Party Like a Deejay','rays'],
+ workers:['rose','1.600','persone al lavoro'],
+ work:['','<small>circa</small> 34.000','ore di lavoro'],
+ ground:['','300.000 <small>m²</small>','di suolo occupato','grid'],
+ stage:['rose','2.000 <small>m²</small>','di palchi'],
+ wire:['deep','15 <small>km</small>','di cavi','wave'],
+ lamps:['','1.000','luci montate','rays'],
+ led:['','1.000 <small>m²</small>','di LED','dots'],
+ print:['rose','8.000 <small>m²</small>','di grafiche'],
+ gifts:['red','200.000+','gadget distribuiti']
+};
+const layouts=[{}, {}, {}];
+// Coordinate normalizzate su 24 colonne
+function row(n,y,height,...items){
+ let x=0;
+ for(const [id,width] of items){layouts[n][id]=[x,y,width,height];x+=width}
+}
+row(0,0,1,['hours',6],['music',5],['pod',5],['messages',8]);
+row(0,1,1,['streams',7],['year',10],['views',7]);
+layouts[0].year[3]=2;
+row(0,2,1,['reach',7],['gap',10],['eng',7]);
+row(0,3,1,['insta',7],['tik',6],['crew',11]);
+row(1,0,1.42,['live',10],['ten',7],['party',7]);
+row(1,1.42,1.35,['workers',4.3],['work',5],['ground',5.8],['stage',4.5],['wire',4.4]);
+row(1,2.77,1.23,['lamps',5],['led',6],['print',6],['gifts',7]);
+row(2,0,1,['hours',4.4],['music',4],['pod',4],['messages',6],['streams',5.6]);
+row(2,1,1,['views',8],['year',8],['reach',4.65],['eng',3.35]);
+layouts[2].year[3]=2;
+row(2,2,1,['insta',4.4],['tik',3.6],['gap',8],['crew',8]);
+row(2,3,1.1,['live',10],['ten',6.5],['party',7.5]);
+row(2,4.1,.95,['workers',4.3],['work',5],['ground',5.8],['stage',4.5],['wire',4.4]);
+row(2,5.05,.95,['lamps',5],['led',6],['print',6],['gifts',7]);
+function tileArt(kind){
+ let paths='';
+ const line=(d,opacity,width=1)=>'<path d="'+d+'" stroke="currentColor" opacity="'+opacity+'" stroke-width="'+width+'" fill="none"/>';
+ if(kind==='wave'||kind==='fan'){
+  for(let i=0;i<54;i++){
+   let d='';
+   for(let j=0;j<=80;j++){
+    const u=j/80,q=i/54,side=(u*2-1)**2;
+    const y=kind==='wave'?89+6*Math.sin(9*u+3*q)+side*(27*Math.cos(8*u-2.8*q)-14):105-(1-u)**1.25*(q*103+8);
+    d+=(j?'L':'M')+j*5+' '+y.toFixed(2);
+   }
+   paths+=line(d,i%14===0?.85:.22,.46)
+  }
+ }
+ if(kind==='bars')for(let j=0;j<68;j++)paths+=line('M'+j*6+' 102v-'+(4+15*Math.sin(j*.24)**4+5*Math.sin(j)**2),.55,3);
+ if(kind==='rays')for(let j=0;j<26;j++)paths+=line('M'+(j%2?70:320)+' 125L'+(-370+j*44)+' -35',.06,5+7*Math.sin(j)**2);
+ if(kind==='grid')for(let j=0;j<25;j++)paths+=line('M200 37L'+(-250+j*38)+' 130M0 '+(72+j*j*.35)+'h400',.22,.6);
+ if(kind==='dial')for(let j=0;j<120;j++){
+  const a=j*Math.PI/60;
+  paths+=line('M'+(200+212*Math.cos(a))+' '+(50+51*Math.sin(a))+'l'+(-13*Math.cos(a))+' '+(-5*Math.sin(a)),.52,1.6)
+ }
+ if(kind==='dots')return '<div class="art" style="background:radial-gradient(#ff5146 1.8px,transparent 2.4px) 0 0/10px 10px;mask-image:linear-gradient(120deg,#000,transparent 39%,transparent 68%,#000)"></div>';
+ return '<svg class="art" viewBox="0 0 400 100" preserveAspectRatio="none" style="color:'+({dial:'#fff',rays:'#ffdbac',bars:'#ff4138',grid:'#ff463e'}[kind]||'#ff5347')+'">'+paths+'</svg>';
+}
+const tiles=[];
+for(const [id,[color,value,label,kind,sub]] of Object.entries(tdata)){
+ const el=document.createElement('div');el.className='tile '+color;el.id=id;
+ const content=Array.isArray(value)?(label?'<div class="cap">'+label+'</div>':'')+'<div class="pair">'+value.map(([num,title])=>'<div><b>'+num+'</b><span>'+title+'</span></div>').join('')+'</div>':'<div class="num">'+value+'</div><div class="label">'+label+'</div>'+(sub?'<div class="sub">'+sub+'</div>':'');
+ el.innerHTML=(kind?tileArt(kind):'')+'<div class="content">'+content+'</div>';
+ board.appendChild(el);tiles.push(el);
+}
+function layout(n){
+ const dense=n===2,margin=dense?38:55,gy=dense?34:52,gap=dense?12:18;
+ const unit=(1920-2*margin+gap)/24,vert=(1080-gy*2+gap)/(dense?6:4);
+ const data=layouts[n];
+ for(const el of tiles){
+  const pos=data[el.id];el.hidden=!pos;el.style.display=pos?'flex':'none';if(!pos)continue;
+  const [col,r,span,tall]=pos,x=margin+col*unit,y=gy+r*vert,w=span*unit-gap,h=tall*vert-gap;
+  const id=el.id,hero=id==='year';
+  let label=hero?(dense?37:52):dense?25:Math.min(39,Math.round(w*.081));
+  let f=hero?h*.61:Math.min(h*(dense?.49:.47),w*.275);
+  if(id==='crew')f=dense?65:102;
+  if(id==='live')f=dense?51:56;
+  if(id==='views'||id==='streams')f=dense?80:114;
+  if(id==='party'||id==='ten')f=dense?80:117;
+  if(id==='live')label=dense?25:31;
+  Object.assign(el.style,{left:x+'px',top:y+'px',width:w+'px',height:h+'px',borderRadius:(dense?24:35)+'px',fontSize:f+'px'});
+  el.style.setProperty('--label',label+'px');
+  el.loc={x,y,w,h};
+ }
+ for(const el of tiles.filter(e=>!e.hidden)){
+  const w=el.loc.w,h=el.loc.h;
+  const body=el.querySelector('.content');
+  for(const item of el.querySelectorAll('.label,.sub,.num,.cap')){
+   item.style.fontSize='';
+   if(item.offsetWidth>w*.9)item.style.fontSize=(parseFloat(getComputedStyle(item).fontSize)*w*.9/item.offsetWidth)+'px'
+  }
+  if(body.offsetHeight>h*.88)body.style.scale=h*.88/body.offsetHeight;else body.style.scale=1;
+ }
+}
+let boardTimer;
+function tween(el,frames,duration,delay=0){
+ if(!reduced.matches)el.animate(frames,{duration,delay,fill:'backwards',easing:'cubic-bezier(.54,0,.19,1)'})
+}
+function switchBoard(n,was){
+ const next=n-12,last=was-12;
+ clearTimeout(boardTimer);
+ const inside=next>=0&&next<=2;
+ if(!inside){
+  if(last===2&&n===15&&!reduced.matches){
+   board.getAnimations().forEach(a=>a.cancel());
+   board.style.background='transparent';
+   for(const e of tiles){
+    const x=e.offsetLeft+e.offsetWidth/2,y=e.offsetTop+e.offsetHeight/2;
+    const c=[301,741,1179,1618].reduce((a,b)=>Math.abs(a-x)<Math.abs(b-x)?a:b);
+    e.animate([{opacity:1,transform:'none'},{opacity:0,transform:'translate('+(c-x)+'px,'+(633-y)+'px) scale(.05)'}],{duration:680,delay:Math.abs(y-530)*.42,fill:'forwards',easing:'cubic-bezier(.58,0,.33,1)'})
+   }
+   boardTimer=setTimeout(()=>board.hidden=true,900)
+  }else board.hidden=true;
+  return
+ }
+ const old=new Map();
+ if(!board.hidden&&last>=0&&last<=2)for(const e of tiles){
+  const c=getComputedStyle(e);
+  if(c.display==='none')continue;
+  old.set(e,[{left:c.left,top:c.top,width:c.width,height:c.height,borderRadius:c.borderRadius,opacity:c.opacity,transform:c.transform},getComputedStyle(e.lastElementChild).scale])
+ }
+ for(const a of board.getAnimations({subtree:true}))a.cancel();
+ board.hidden=false;board.style.background='#080608';
+ layout(2);
+ for(const e of tiles){
+  const body=e.lastElementChild,base=e.loc;
+  const [before,scale]=old.get(e)||[];
+  const p=layouts[next][e.id];
+  if(!p){
+   if(before&&!reduced.matches){
+    Object.assign(e.style,before);body.style.scale=scale;
+    const exit=e.animate([before,{opacity:0,transform:'translateY(-65px) scale(.9)'}],{duration:380,fill:'forwards'});
+    exit.onfinish=()=>{if(current===n&&!layouts[next][e.id])e.style.display='none'}
+   }else e.style.display='none';
+   continue
+  }
+  const dense=next===2,margin=dense?38:55,gy=dense?34:52,gap=dense?12:18;
+  const u=(1920-2*margin+gap)/24,v=(1080-gy*2+gap)/(dense?6:4);
+  const x=margin+p[0]*u,y=gy+p[1]*v,w=p[2]*u-gap,h=p[3]*v-gap;
+  const after={left:x+'px',top:y+'px',width:w+'px',height:h+'px',borderRadius:(dense?24:35)+'px',opacity:'1',transform:'none'};
+  Object.assign(e.style,after);
+  body.style.width=base.w+'px';
+  const fit=Math.min(h/base.h,w/base.w)*Number(body.style.scale);
+  body.style.scale=fit;
+  if(before){
+   const delay=next===1?185:0;
+   tween(e,[before,after],990,delay);
+   tween(body,[{scale:scale==='none'?1:scale},{scale:fit}],990,delay);
+  }else{
+   const hero=next===0&&e.id==='year',dx=960-x-w/2,dy=540-y-h/2;
+   const start=hero?'translate('+dx+'px,'+dy+'px) scale(2.4)':'translateY('+(dense?-58:70)+'px) scale(.86)';
+   const delay=hero?0:next===0?620+Math.abs(dx)*.45:next===2&&last===1?500+y*.32:230+Math.abs(dx)*.3+y*.17;
+   tween(e,[{opacity:0,transform:start},after],hero?1420:790,delay)
+  }
+ }
+}
+
 function show(index,extra=false,count=1){
  const n=Math.max(0,Math.min(index,slides.length-1)),s=slides[n];
- if(current!==n){
+ const was=current; if(current!==n){
   clearTimeout(cleanup);
   slides.forEach(el=>el.classList.remove('exit'));
   const prev=slides[current];
@@ -738,7 +961,7 @@ function show(index,extra=false,count=1){
  }
  step=extra&&s.hasAttribute('data-extra');
  if(current===0){brand=step?4:count;intro()}
- s.classList.toggle('more',step);if(reduced.matches)draw();
+ s.classList.toggle('more',step);if(mobile!==(innerHeight>innerWidth && !(n>=6&&n<=14)))resize();switchBoard(n,was);if(reduced.matches||was>=12||n>=12)draw();
  slides.forEach(el=>el.inert=el!==s);
  const detail=s.querySelector('.details,.metrics,.cover .center');
  if(detail)detail.inert=!step;
@@ -786,6 +1009,6 @@ addEventListener('resize',resize);
 reduced.addEventListener('change',draw);
 resize();
 const [page,sub]=location.hash.slice(1).split('.');
-show((Number.parseInt(page)||1)-1,sub==='1',/^b[234]$/.test(sub)?Number(sub[1]):1);addEventListener('load',draw);
+show((Number.parseInt(page)||1)-1,sub==='1',/^b[234]$/.test(sub)?Number(sub[1]):1);addEventListener('load',()=>document.fonts.ready.then(()=>{if(current>=12&&current<=14)switchBoard(current,-1);draw()}));
 </script>
 </body></html>
